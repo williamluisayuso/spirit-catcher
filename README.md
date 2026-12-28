@@ -4,7 +4,9 @@ A small browser game. Ghosts drift up from a graveyard, and you have one minute 
 
 ## Play
 
-Download `index.html` and open it in any modern browser. There is nothing to install or build.
+**[Play it in your browser](https://williamluisayuso.github.io/spirit-catcher/)**
+
+To play offline, download `index.html` and open it in any modern browser. There is nothing to install or build.
 
 Click or tap the ghosts before they fade:
 
