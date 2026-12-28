@@ -32,3 +32,7 @@ Press `Esc` to pause.
 ## How it's built
 
 Everything is in `index.html`: plain HTML, CSS and JavaScript drawn on a canvas, with no dependencies. The fonts load from Google Fonts, and the game falls back to system fonts when offline.
+
+## License
+
+[MIT](LICENSE)
